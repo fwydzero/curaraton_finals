@@ -1,0 +1,90 @@
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Alarm Home
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <style>
+   @import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+    body {
+      font-family: 'Roboto', sans-serif;
+    }
+    .text-shadow {
+      text-shadow: 2px 2px 3px #000000a0;
+    }
+  </style>
+ </head>
+ <body class="bg-[#5B8A99] min-h-screen flex flex-col max-w-[360px] mx-auto border border-black">
+  <!-- Top bar -->
+  <header class="flex items-center justify-between px-4 py-2 border-b border-black relative bg-[#5B8A99]">
+   <div class="flex items-center space-x-3">
+    <div class="bg-white rounded-full w-14 h-14 flex items-center justify-center shadow-lg">
+     <img alt="Round white background with an orange and blue alarm clock icon in center" class="w-12 h-12" height="48" src="https://storage.googleapis.com/a1aa/image/13fc8087-b61a-454c-641a-3cda25139944.jpg" width="48"/>
+    </div>
+    <h1 class="text-black font-extrabold text-xl uppercase underline text-shadow select-none">
+     HOME
+    </h1>
+   </div>
+   <div class="flex flex-col items-center cursor-pointer select-none">
+    <i class="fas fa-sign-out-alt text-black text-xl">
+    </i>
+    <span class="text-xs text-gray-300 mt-0.5">
+     sign out
+    </span>
+   </div>
+  </header>
+  <!-- Main content -->
+  <main class="flex-grow flex flex-col items-center justify-center space-y-10 px-4 py-8">
+   <div class="bg-gradient-to-b from-[#9bb9d9] to-[#3a6db1] rounded-xl w-48 h-20 flex flex-col items-center justify-center shadow-md">
+    <span class="text-black text-lg font-medium">
+     10:00 AM
+    </span>
+    <span class="text-white text-[9px] mt-1">
+     Saturday,July 19,2025
+    </span>
+   </div>
+   <div class="flex flex-col items-center space-y-2">
+    <i class="fas fa-ban text-black text-7xl">
+    </i>
+    <span class="text-black text-xs select-none">
+     No alarm
+    </span>
+   </div>
+   <button aria-label="Add alarm" class="bg-gray-300 rounded-full w-10 h-10 flex items-center justify-center text-black text-2xl font-bold shadow-md hover:bg-gray-400 focus:outline-none" type="button">
+    +
+   </button>
+  </main>
+  <!-- Bottom navigation -->
+  <nav class="bg-[#a9c6d3] border-t border-black flex justify-around items-center py-2 text-black text-xs select-none">
+   <div class="flex flex-col items-center space-y-1 cursor-pointer">
+    <i class="fas fa-bed text-lg">
+    </i>
+    <span>
+      <a class="font-bold underline" href="sleep routine.html">
+     sleep Routine
+     </a>
+    </span>
+   </div>
+   <div class="flex flex-col items-center space-y-1 cursor-pointer">
+    <i class="fas fa-home text-lg">
+    </i>
+    <span>
+     Home
+    </span>
+   </div>
+   <div class="flex flex-col items-center space-y-1 cursor-pointer">
+    <i class="fas fa-sync-alt text-lg">
+    </i>
+    <span>
+      <a class="font-bold underline" href="sleep routine.html">
+     sleep goal
+     </a>
+    </span>
+   </div>
+  </nav>
+ </body>
+</html>

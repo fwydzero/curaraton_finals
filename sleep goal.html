@@ -1,0 +1,98 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sleep Goal</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+  />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-[#4E828E] min-h-screen flex items-center justify-center p-4">
+  <div class="w-full max-w-xs">
+    <header class="bg-black text-white text-center py-2 text-sm font-semibold tracking-wide">
+      Sleep Goal
+    </header>
+
+    <main class="mt-6 text-white text-xs font-semibold">
+      <section>
+        <p class="mb-3">Choose days</p>
+        <div class="flex justify-between max-w-xs mx-auto mb-6">
+          <div class="w-8 h-8 rounded-full bg-white text-[#4E828E] flex items-center justify-center font-bold">S</div>
+          <div class="w-8 h-8 rounded-full bg-white text-[#4E828E] flex items-center justify-center font-bold">M</div>
+          <div class="w-8 h-8 rounded-full bg-white text-[#4E828E] flex items-center justify-center font-bold">T</div>
+          <div class="w-8 h-8 rounded-full bg-white text-[#4E828E] flex items-center justify-center font-bold">W</div>
+          <div class="w-8 h-8 rounded-full bg-white text-[#4E828E] flex items-center justify-center font-bold">T</div>
+          <div class="w-8 h-8 rounded-full bg-white text-[#4E828E] flex items-center justify-center font-bold">F</div>
+          <div class="w-8 h-8 rounded-full bg-white text-[#4E828E] flex items-center justify-center font-bold">S</div>
+        </div>
+      </section>
+
+      <section>
+        <p class="mb-3 font-bold text-[10px]">Choose hours</p>
+        <div class="flex justify-between mb-6 max-w-xs mx-auto">
+          <div class="flex items-center space-x-2">
+            <i class="fas fa-moon text-white text-lg"></i>
+            <div class="text-[9px] font-semibold leading-none">
+              <p>09:25 PM</p>
+              <p class="text-[#A0B0B6]">Bedtime</p>
+            </div>
+          </div>
+          <div class="flex items-center space-x-2">
+            <div class="text-[9px] font-semibold leading-none text-right">
+              <p>05:15 AM</p>
+              <p class="text-[#A0B0B6]">Wake-up time</p>
+            </div>
+            <i class="fas fa-clock text-white text-lg"></i>
+          </div>
+        </div>
+
+        <div class="bg-[#D9D9D9] text-black rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6 font-semibold text-xs">
+          7h 50m
+        </div>
+
+        <p class="text-[10px] font-semibold mb-2 text-center text-[#A0B0B6]">New sleep goal</p>
+      </section>
+
+      <section class="mb-6 max-w-xs mx-auto text-white text-[10px] font-semibold">
+        <p class="mb-2">Bedtime reminder</p>
+        <form class="space-y-2">
+          <label class="flex items-center space-x-2">
+            <input type="radio" name="reminder" class="w-3 h-3" />
+            <span>9:25 PM <span class="text-[#A0B0B6]">at bedtime</span></span>
+          </label>
+          <label class="flex items-center space-x-2">
+            <input type="radio" name="reminder" class="w-3 h-3" />
+            <span>9:10 PM <span class="text-[#A0B0B6]">15 min before</span></span>
+          </label>
+          <label class="flex items-center space-x-2">
+            <input type="radio" name="reminder" class="w-3 h-3" />
+            <span>8:55 PM <span class="text-[#A0B0B6]">30 min before</span></span>
+          </label>
+          <label class="flex items-center space-x-2">
+            <input type="radio" name="reminder" class="w-3 h-3" />
+            <span>8:40 PM <span class="text-[#A0B0B6]">45 min before</span></span>
+          </label>
+          <label class="flex items-center space-x-2">
+            <input type="radio" name="reminder" class="w-3 h-3" />
+            <span>No reminder</span>
+          </label>
+        </form>
+      </section>
+
+      <div class="flex justify-center">
+        <button class="bg-black text-white text-xs font-semibold rounded-full px-6 py-2">
+          SAVE
+        </button>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
